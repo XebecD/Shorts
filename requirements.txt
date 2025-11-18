@@ -1,0 +1,36 @@
+# YouTube Short Agent - Python Dependencies
+# 
+# Core dependencies for timeline models, services, and audio transcription
+
+# Data validation and models
+# Pydantic is used for Timeline, Segment, AudioEvent, AssetRef models
+pydantic>=2.12.0,<3.0.0
+
+# Speech-to-Text service (OpenAI Whisper)
+# Used by STTService for audio transcription with timestamps
+# Note: This package automatically downloads Whisper models on first use
+openai-whisper>=20231117
+
+# OpenAI API client
+# Used by PlanningService for LLM-based timeline generation
+openai>=1.0.0
+
+# Shotstack API SDK
+# Used by RenderService for video rendering
+# Note: Using the available version from PyPI
+shotstack-sdk>=0.2.0,<1.0.0
+
+# Streamlit web app framework
+# Used for the web UI
+streamlit>=1.28.0
+
+# Dependencies automatically installed by pydantic (included for clarity):
+# - pydantic-core (core validation engine)
+# - typing-extensions (type hints support)
+# - annotated-types (annotated type support)
+# - typing-inspection (typing introspection utilities)
+
+# Standard library modules used (no installation needed):
+# - uuid (UUID generation)
+# - pathlib (Path operations)
+# - json (JSON serialization)
